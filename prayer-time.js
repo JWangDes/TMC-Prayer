@@ -13,7 +13,7 @@
   const simDate = q.get("simDate");    // e.g. 2025-11-01
   const simHour = q.get("simHour");    // e.g. 21
   const forceTomorrow = q.get("forceTomorrow") === "1";
-  const THRESH = Number(q.get("thresh") || 22); // rollover hour (default 22 = 10pm)
+  const THRESH = Number(q.get("thresh") || 23); // rollover hour (default 22 = 10pm)
 
   // build a Cambridge "now"
   function cambridgeNow() {
